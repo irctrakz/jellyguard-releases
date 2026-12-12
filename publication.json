@@ -1,48 +1,62 @@
 {
   "assets": [
     {
-      "id": 871875130,
-      "name": "jellyfin-plugin-wgslirp-1.0.0.2.zip",
-      "publicUrl": "https://github.com/irctrakz/jellyguard-releases/releases/download/v1.0.0.2/jellyfin-plugin-wgslirp-1.0.0.2.zip",
-      "sha256": "f903d1a61a3234fe64036181a74284ec3b5dedec148cc3b044826127ba0a80b5",
-      "size": 4106352
+      "id": 872012834,
+      "name": "jellyfin-plugin-wgslirp-1.0.0.3.zip",
+      "publicUrl": "https://github.com/irctrakz/jellyguard-releases/releases/download/v1.0.0.3/jellyfin-plugin-wgslirp-1.0.0.3.zip",
+      "sha256": "71e8ab8a72f27caf9242eee3a4dfde9080f296805afeae4099906477ccb5b34f",
+      "size": 4120794
     },
     {
-      "id": 871875229,
-      "name": "jellyfin-plugin-wgslirp-1.0.0.2.zip.json",
-      "publicUrl": "https://github.com/irctrakz/jellyguard-releases/releases/download/v1.0.0.2/jellyfin-plugin-wgslirp-1.0.0.2.zip.json",
-      "sha256": "a671b5fde1496cdb9cb1954409679897c1f13bf7f1f606c0e0979f2be66d2c40",
-      "size": 2060
+      "id": 872012912,
+      "name": "jellyfin-plugin-wgslirp-1.0.0.3.zip.json",
+      "publicUrl": "https://github.com/irctrakz/jellyguard-releases/releases/download/v1.0.0.3/jellyfin-plugin-wgslirp-1.0.0.3.zip.json",
+      "sha256": "58ff956cd067b92d939b416c39f8169c741b2a9a39dd4e0609a3e00dc710831b",
+      "size": 2143
     },
     {
-      "id": 871875295,
-      "name": "jellyfin-plugin-wgslirp-1.0.0.2.zip.sha256",
-      "publicUrl": "https://github.com/irctrakz/jellyguard-releases/releases/download/v1.0.0.2/jellyfin-plugin-wgslirp-1.0.0.2.zip.sha256",
-      "sha256": "834c07f4dd63bf41d774fa14190e08e597cecfc629dce72ce02ea7327558666f",
+      "id": 872012961,
+      "name": "jellyfin-plugin-wgslirp-1.0.0.3.zip.sha256",
+      "publicUrl": "https://github.com/irctrakz/jellyguard-releases/releases/download/v1.0.0.3/jellyfin-plugin-wgslirp-1.0.0.3.zip.sha256",
+      "sha256": "5c6ace380f09f1de2e4204d7da9a42d09bd2e005e4c2bf02c9f161d9b2d061fb",
       "size": 103
     },
     {
-      "id": 871875358,
+      "id": 872013013,
       "name": "manifest.json",
-      "publicUrl": "https://github.com/irctrakz/jellyguard-releases/releases/download/v1.0.0.2/manifest.json",
-      "sha256": "f4077559e611ab8a173e24092790152a5c29b5f84b020781e8ed045dbac00f3e",
-      "size": 4129
+      "publicUrl": "https://github.com/irctrakz/jellyguard-releases/releases/download/v1.0.0.3/manifest.json",
+      "sha256": "70c0db5c4b9dd7293d0edebd8ce41b1052b6ce0fba889c2396582648eb474d1d",
+      "size": 4005
     },
     {
-      "id": 871875422,
+      "id": 872013064,
       "name": "release-notes.md",
-      "publicUrl": "https://github.com/irctrakz/jellyguard-releases/releases/download/v1.0.0.2/release-notes.md",
-      "sha256": "7decf679cc7d1ff3782b753aa77278867de733c8ff9a465bf930228f5eadfaab",
-      "size": 1436
+      "publicUrl": "https://github.com/irctrakz/jellyguard-releases/releases/download/v1.0.0.3/release-notes.md",
+      "sha256": "b7ff7b0df9ff7df5c7430a47a62b988d299fbbd2c7c57001908d0969ca09eb31",
+      "size": 1262
+    },
+    {
+      "id": 872013126,
+      "name": "jellyguard-1.0.0.3-source.zip",
+      "publicUrl": "https://github.com/irctrakz/jellyguard-releases/releases/download/v1.0.0.3/jellyguard-1.0.0.3-source.zip",
+      "sha256": "2bf0d4df1f347d948c142d2899160deb8bcdc3d450fc3630a03f82f4cb8635b9",
+      "size": 232314
+    },
+    {
+      "id": 872013186,
+      "name": "jellyguard-1.0.0.3-source.zip.sha256",
+      "publicUrl": "https://github.com/irctrakz/jellyguard-releases/releases/download/v1.0.0.3/jellyguard-1.0.0.3-source.zip.sha256",
+      "sha256": "6fb95e41631f35c57e0534b1934f10d1a53540340c5b4ffeb961e2003ee174f8",
+      "size": 96
     }
   ],
-  "catalogMd5": "62ed669290eff6f379dcd5fc284f1bed",
+  "catalogMd5": "8556118a59827fc6a0182e60dc818d72",
   "draftAssetsVerified": true,
   "j8Complete": false,
   "latestReleaseVerified": true,
-  "manifestSha256": "f4077559e611ab8a173e24092790152a5c29b5f84b020781e8ed045dbac00f3e",
-  "packageSha256": "f903d1a61a3234fe64036181a74284ec3b5dedec148cc3b044826127ba0a80b5",
-  "packageSourceCommit": "209f17b3afb2b47f9f21b12372d803e6c53b720a",
+  "manifestSha256": "70c0db5c4b9dd7293d0edebd8ce41b1052b6ce0fba889c2396582648eb474d1d",
+  "packageSha256": "71e8ab8a72f27caf9242eee3a4dfde9080f296805afeae4099906477ccb5b34f",
+  "packageSourceCommit": "7d9cc66bd5d648bba9eab614b544ea3a23b07c62",
   "platforms": [
     "linux-amd64",
     "linux-arm64"
@@ -50,16 +64,17 @@
   "previousCatalogVersionVerified": true,
   "publicAssetsVerified": true,
   "publicManifestUrl": "https://github.com/irctrakz/jellyguard-releases/releases/latest/download/manifest.json",
-  "publicMetadataCommit": "96ce7852830fc38e58c3b0522a1c29d16fb3b1d1",
-  "publishedAt": "2026-12-12T21:34:43Z",
-  "releaseId": 479855675,
+  "publicMetadataCommit": "20131ee35609485c985ea6babd4dfe9668aa5924",
+  "publishedAt": "2026-12-12T22:22:21Z",
+  "releaseId": 479885853,
   "releasePublished": true,
-  "releaseUrl": "https://github.com/irctrakz/jellyguard-releases/releases/tag/v1.0.0.2",
-  "tag": "v1.0.0.2",
+  "releaseUrl": "https://github.com/irctrakz/jellyguard-releases/releases/tag/v1.0.0.3",
+  "sourceZipSha256": "2bf0d4df1f347d948c142d2899160deb8bcdc3d450fc3630a03f82f4cb8635b9",
+  "tag": "v1.0.0.3",
   "tagTargetVerified": true,
-  "version": "1.0.0.2",
+  "version": "1.0.0.3",
   "versions": [
-    "1.0.0.2",
-    "1.0.0.1"
+    "1.0.0.3",
+    "1.0.0.2"
   ]
 }

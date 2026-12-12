@@ -1,7 +1,7 @@
 # JellyGuard for Jellyfin
 
 Public plugin catalog and release assets for **JellyGuard**. This repository
-contains release metadata and binaries; implementation source is maintained separately.
+contains release metadata, binaries and versioned source archives.
 
 ## Linux installation
 
@@ -29,7 +29,7 @@ required by Jellyfin's catalog protocol. Windows/macOS releases are not included
 
 ## Verified release
 
-[JellyGuard 1.0.0.2](https://github.com/irctrakz/jellyguard-releases/releases/tag/v1.0.0.2)
+[JellyGuard 1.0.0.3](https://github.com/irctrakz/jellyguard-releases/releases/tag/v1.0.0.3)
 is published for Linux x64/ARM64. All public assets and the catalog download were
 verified against the tested package. See [publication.json](publication.json)
 for hashes and download URLs. `release-plan.json` is the frozen preparation lock;
@@ -39,6 +39,7 @@ the publication receipt records the completed publication. Cross-platform work
 Update through Jellyfin's catalog and restart. Version 1.0.0.1 migrates saved state
 to DataPath/JellyGuard and preserves identity and peers. Use **Clean uninstall**
 in JellyGuard when you want to delete that state. A regular uninstall preserves it.
-The catalog retains 1.0.0.0 for rollback.
 
-The catalog offers **1.0.0.2** and **1.0.0.1** for rollback. Version 1.0.0.2 fixes the endpoint settings hints and includes the third-party notices and json-everything binary terms in the ZIP.
+The catalog offers **1.0.0.3** and **1.0.0.2** for rollback. Version 1.0.0.3 adds automatic first-run server key generation, server-side public IPv4 lookup and port tooltips. Corresponding GPL-3.0-only source is available with the release.
+
+[Download the 1.0.0.3 source ZIP and build instructions](https://github.com/irctrakz/jellyguard-releases/releases/download/v1.0.0.3/jellyguard-1.0.0.3-source.zip).
