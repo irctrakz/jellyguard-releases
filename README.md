@@ -26,3 +26,12 @@ catalog. Preserve current DataPath/wgslirp state, including revoked peers.
 
 Use SHA-256 and provenance sidecars to verify the ZIP. The manifest's MD5 field is
 required by Jellyfin's catalog protocol. Windows/macOS releases are not included.
+
+## Verified release
+
+[JellyGuard 1.0.0.0](https://github.com/irctrakz/jellyguard-releases/releases/tag/v1.0.0.0)
+is published for Linux x64/ARM64. All public assets and the catalog download were
+verified against the tested package. See [publication.json](publication.json)
+for hashes and download URLs. `release-plan.json` is the frozen preparation lock;
+the publication receipt records the completed publication. Cross-platform work
+(J8) remains incomplete.
