@@ -1,12 +1,20 @@
 [
   {
     "category": "General",
-    "description": "Linux x64/ARM64 only; requires Jellyfin 12.4.0. Windows/macOS distribution is not included. Managed WireGuard access using a bundled, pinned Go helper. Configure UDP access and restart after installation. Helper connections are classified as local Jellyfin access; remote-only restrictions do not apply.",
+    "description": "Linux x64/ARM64 and Windows x64; requires Jellyfin 12.4.0. Check each version's changelog for its platforms. Managed WireGuard access using a bundled, pinned Go helper. Configure UDP access and restart after installation. Helper connections are classified as local Jellyfin access; remote-only restrictions do not apply.",
     "guid": "fec1d8f0-1ce8-4226-9759-1af239a3c586",
     "name": "JellyGuard",
-    "overview": "Linux x64/ARM64 only - private Jellyfin access through WireGuard",
+    "overview": "Linux x64/ARM64 and Windows x64 - private Jellyfin access through WireGuard",
     "owner": "irctrakz",
     "versions": [
+      {
+        "changelog": "# JellyGuard 1.0.0.4\n\nJellyGuard now supports Jellyfin 12.4 on Windows x64 alongside Linux x64 and ARM64. Install JellyGuard from the same catalog on each supported platform and restart Jellyfin after installation. On Windows, allow inbound UDP to the configured Helper UDP Port if clients connect from another machine.\n\n- Applying endpoint settings while the helper is disabled offers to start it.\n- Client QR setup closes when you generate and authorize the client. Scan the QR code before closing the result.\n- The catalog keeps 1.0.0.3 as a Linux-only rollback option.\n\nThe ZIP includes the pinned Go helper for each supported platform, the plugin license and third-party notices. A corresponding source archive is available alongside the installable ZIP.\n",
+        "checksum": "ffb9712ececb92f3293b8fa541276f34",
+        "sourceUrl": "https://github.com/irctrakz/jellyguard-releases/releases/download/v1.0.0.4/jellyfin-plugin-wgslirp-1.0.0.4.zip",
+        "targetAbi": "12.4.0.0",
+        "timestamp": "2026-12-12T22:57:39Z",
+        "version": "1.0.0.4"
+      },
       {
         "changelog": "# JellyGuard 1.0.0.3 for Linux\n\nFor Jellyfin 12.4 on Linux x64 and ARM64.\n\n- Leave the server private key blank on first apply to generate a WireGuard\n  identity. Later blank applies keep the saved key. Import is still available.\n- Click **IPv4** under **Public host** to look up the Jellyfin server's public\n  IPv4 through ipify. The result fills the form for you to review and apply.\n- **Helper UDP Port** and **Host destination port** have shorter labels and\n  inline port details that open from the information buttons.\n\nUpgrade through Jellyfin's catalog and restart. The catalog also offers\n1.0.0.2 for rollback. Saved JellyGuard endpoint settings, server identity and\npeer state carry forward.\n\n## License and source\n\nThe project-owned JellyGuard plugin code is GPL-3.0-only. The ZIP includes\nthe full license, third-party notices and json-everything binary terms. The\nbundled Go helper retains its Apache-2.0 license.\n\n[Download the corresponding source and build instructions](https://github.com/irctrakz/jellyguard-releases/releases/download/v1.0.0.3/jellyguard-1.0.0.3-source.zip).\n\nJellyfin treats connections forwarded by the helper as local. Its remote-only\nrestrictions and bitrate limits do not apply. Jellyfin user authentication\nstill applies.\n",
         "checksum": "8556118a59827fc6a0182e60dc818d72",
@@ -14,14 +22,6 @@
         "targetAbi": "12.4.0.0",
         "timestamp": "2026-12-12T22:13:34Z",
         "version": "1.0.0.3"
-      },
-      {
-        "changelog": "# JellyGuard 1.0.0.2 for Linux\n\nCorrective update for Jellyfin 12.4 on Linux x64 and ARM64.\n\n- Jellyfin's native input labels now leave help text below the Public host,\n  Keepalive seconds and imported server private key fields. Desktop fields\n  align across cards, and the cards stack on narrow screens.\n- The ZIP includes complete third-party notices for the bundled .NET libraries,\n  browser QR libraries, Go toolchain and linked Go helper modules.\n\n## Terms for the bundled json-everything binaries\n\nJsonSchema.Net 9.7.0, JsonPointer.Net 7.1.0 and Json.More.Net 3.1.0 are upstream\nNuGet binaries under the Open Source Maintenance Fee Agreement. It describes\na fee for revenue-generating use when annual gross revenue is at least\nUS$10,000, subject to its exemptions. It permits redistribution under the\nMIT license terms and permits independent builds from the MIT-licensed\nsource. The full agreement and MIT notices are in THIRD_PARTY_NOTICES.md\ninside the ZIP. See the [upstream package agreement](https://www.nuget.org/packages/JsonPointer.Net/7.1.0/License).\n\nUpgrade through Jellyfin's catalog and restart. The update uses the same\nsaved settings, server identity and peer state as 1.0.0.1. Clean uninstall\nretains its existing behavior. The pinned Go helper is included.\n\nJellyfin treats forwarded connections as local. Its remote-only restrictions\nand bitrate limits do not apply. Jellyfin user authentication still applies.\n",
-        "checksum": "62ed669290eff6f379dcd5fc284f1bed",
-        "sourceUrl": "https://github.com/irctrakz/jellyguard-releases/releases/download/v1.0.0.2/jellyfin-plugin-wgslirp-1.0.0.2.zip",
-        "targetAbi": "12.4.0.0",
-        "timestamp": "2026-12-12T21:01:09Z",
-        "version": "1.0.0.2"
       }
     ]
   }
