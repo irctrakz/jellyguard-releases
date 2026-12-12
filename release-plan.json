@@ -1,10 +1,10 @@
 {
   "assetsSha256": {
-    "jellyfin-plugin-wgslirp-1.0.0.0.zip": "2bf0a60a021af5ee9753fdb1cce3cc5f41a053a5104b2768ae8e6538084fa015",
-    "jellyfin-plugin-wgslirp-1.0.0.0.zip.json": "3330cc98f24fc0ec22bdbcf2383114bb3107bee1f40bbe7736db5942530a5299",
-    "jellyfin-plugin-wgslirp-1.0.0.0.zip.sha256": "4eb093a97253d5be2ba0b0ddb1761a3350261ab08c1b4a02a5dd9aa275b3996f",
-    "manifest.json": "ba0432e9bb3ead2b3632c34569637181ab1fcfbccdf8547adecc781d927cfcf7",
-    "release-notes.md": "f29e331e4d24c98ae3e85d0cabde0923bbcf3b35d79c41ac229b1f18e55ed802"
+    "jellyfin-plugin-wgslirp-1.0.0.1.zip": "8f4c88758fdfa110dc897170607f774384046c1c80a1f9f93ed23fd80d5e7a03",
+    "jellyfin-plugin-wgslirp-1.0.0.1.zip.json": "5ab97366a37088873d7f34bfa8c6191ede85c20448cb7254688690a23da236ca",
+    "jellyfin-plugin-wgslirp-1.0.0.1.zip.sha256": "8fb5d5970dbc1f36c37a22c59877af5c6444617c3e969f6943fbac932cccfdac",
+    "manifest.json": "9eb32db1174a116356b3f0c331bfeba2c010e6da86b0fb6f4039365d35d809a5",
+    "release-notes.md": "bbec70214bc7d7ed1bb1190a3ab4270dbf67c62d64324e973256966215ed6ed4"
   },
   "j8Complete": false,
   "platforms": [
@@ -12,9 +12,9 @@
     "linux-arm64"
   ],
   "repositoryManifestUrl": "https://github.com/irctrakz/jellyguard-releases/releases/latest/download/manifest.json",
-  "sourceCommit": "9579e45175a72dac17f21c5583340eebd324b56e",
+  "sourceCommit": "16c45e5952fe58778f7b6b40dd7d56121c367dd8",
   "status": "prepared-not-published",
-  "tag": "v1.0.0.0",
-  "title": "JellyGuard 1.0.0.0 - Linux x64/ARM64",
-  "version": "1.0.0.0"
+  "tag": "v1.0.0.1",
+  "title": "JellyGuard 1.0.0.1 - Linux x64/ARM64",
+  "version": "1.0.0.1"
 }

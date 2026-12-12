@@ -1,34 +1,24 @@
-# JellyGuard 1.0.0.0 - Linux release
+# JellyGuard 1.0.0.1 for Linux
 
-Linux x64/ARM64 only. Requires Jellyfin 12.4.0 (plugin ABI 12.4.0.0).
-Windows/macOS distribution is not included; J8 remains incomplete.
+For Jellyfin 12.4 on Linux x64 and ARM64. The pinned Go helper is bundled.
 
-JellyGuard provides managed WireGuard access to a fixed Jellyfin TCP destination
-through the bundled, pinned Go wgslirp helper. It includes durable client address
-reservations, live revocation, saved/applied status, administrator-only management,
-client templates and one-time client QR configurations.
+- Endpoint settings now use four cards with aligned desktop input rows. Cards
+  stack on narrow screens, and field hints have consistent spacing and typography.
+- **Clean uninstall** stops the helper, deletes JellyGuard server settings, private
+  keys and peer history, then uses Jellyfin's uninstall action. Type **JellyGuard**
+  to confirm and restart Jellyfin to finish. Normal uninstall preserves the data.
+- The first start migrates the old DataPath/wgslirp directory to DataPath/JellyGuard.
+  The upgrade preserves server identity, active peers, revoked peers and address
+  reservations. If both directories already exist, JellyGuard reports a conflict
+  and preserves both.
 
-The helper and managed dependencies are included. No separate Go installation or
-runtime binary download is required. Publish/forward the configured UDP port
-(default 51820); Docker deployments must explicitly expose that UDP port. Plugin
-storage must permit executing the helper. Restart Jellyfin after installation.
+Update through Jellyfin's plugin catalog and restart. Jellyfin manages the versioned
+plugin directory. Separately saved client configurations remain on their devices.
 
-Jellyfin sees loopback/helper-originated connections as local access. Remote-only
-user permissions and bitrate limits do not protect these connections; Jellyfin
-user authentication still applies. Use the virtual service URL from JellyGuard;
-advertised-address rewriting/discovery is not provided. QR configurations contain
-a client private key and are discarded when their window closes.
+For a rollback to 1.0.0.0, stop Jellyfin and move the current DataPath/JellyGuard
+directory back to DataPath/wgslirp before starting the older plugin. Preserve the
+current state, including revocations.
 
-Validated scope: Linux x64/ARM64, native/container deployment, H.264/AAC direct play,
-software transcodes, seeks, concurrent peers, WebSockets/base URLs, UDP recovery,
-live revocation and helper recovery. Hardware transcoding, other codecs,
-high-concurrency loads and extended soaks are outside this baseline. The earlier
-ARM64 shutdown timeout/retry qualification remains in the acceptance records;
-the later fixture drains host sockets before closing encrypted clients.
-
-Upgrades preserve DataPath/wgslirp. Keep durable state intact during rollback so
-revoked clients do not reappear. For a prior manual installation of this same
-version, stop Jellyfin and move its old version directory outside plugins before
-catalog installation; keep the data directory, then restart, install and restart.
-
-See the Linux catalog release guide for installation, upgrade and rollback instructions.
+Jellyfin treats forwarded connections as local access. Its remote-only user
+restrictions and bitrate limits do not apply. Jellyfin user authentication still
+applies. Linux release scope and platform requirements are unchanged.
