@@ -6,8 +6,7 @@ contains release metadata and binaries; implementation source is maintained sepa
 ## Linux installation
 
 Supports Linux x64 and ARM64 with Jellyfin 12.4.0 (plugin ABI 12.4.0.0).
-The first release is being prepared. Once v1.0.0.0 is published, add this custom
-repository in Jellyfin Dashboard > Plugins > Repositories:
+Add this custom repository in Jellyfin Dashboard > Plugins > Repositories:
 
 ```
 https://github.com/irctrakz/jellyguard-releases/releases/latest/download/manifest.json
