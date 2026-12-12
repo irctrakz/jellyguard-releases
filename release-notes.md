@@ -1,26 +1,26 @@
-# JellyGuard 1.0.0.2 for Linux
+# JellyGuard 1.0.0.3 for Linux
 
-Corrective update for Jellyfin 12.4 on Linux x64 and ARM64.
+For Jellyfin 12.4 on Linux x64 and ARM64.
 
-- Jellyfin's native input labels now leave help text below the Public host,
-  Keepalive seconds and imported server private key fields. Desktop fields
-  align across cards, and the cards stack on narrow screens.
-- The ZIP includes complete third-party notices for the bundled .NET libraries,
-  browser QR libraries, Go toolchain and linked Go helper modules.
+- Leave the server private key blank on first apply to generate a WireGuard
+  identity. Later blank applies keep the saved key. Import is still available.
+- Click **IPv4** under **Public host** to look up the Jellyfin server's public
+  IPv4 through ipify. The result fills the form for you to review and apply.
+- **Helper UDP Port** and **Host destination port** have shorter labels and
+  inline port details that open from the information buttons.
 
-## Terms for the bundled json-everything binaries
+Upgrade through Jellyfin's catalog and restart. The catalog also offers
+1.0.0.2 for rollback. Saved JellyGuard endpoint settings, server identity and
+peer state carry forward.
 
-JsonSchema.Net 9.7.0, JsonPointer.Net 7.1.0 and Json.More.Net 3.1.0 are upstream
-NuGet binaries under the Open Source Maintenance Fee Agreement. It describes
-a fee for revenue-generating use when annual gross revenue is at least
-US$10,000, subject to its exemptions. It permits redistribution under the
-MIT license terms and permits independent builds from the MIT-licensed
-source. The full agreement and MIT notices are in THIRD_PARTY_NOTICES.md
-inside the ZIP. See the [upstream package agreement](https://www.nuget.org/packages/JsonPointer.Net/7.1.0/License).
+## License and source
 
-Upgrade through Jellyfin's catalog and restart. The update uses the same
-saved settings, server identity and peer state as 1.0.0.1. Clean uninstall
-retains its existing behavior. The pinned Go helper is included.
+The project-owned JellyGuard plugin code is GPL-3.0-only. The ZIP includes
+the full license, third-party notices and json-everything binary terms. The
+bundled Go helper retains its Apache-2.0 license.
 
-Jellyfin treats forwarded connections as local. Its remote-only restrictions
-and bitrate limits do not apply. Jellyfin user authentication still applies.
+[Download the corresponding source and build instructions](https://github.com/irctrakz/jellyguard-releases/releases/download/v1.0.0.3/jellyguard-1.0.0.3-source.zip).
+
+Jellyfin treats connections forwarded by the helper as local. Its remote-only
+restrictions and bitrate limits do not apply. Jellyfin user authentication
+still applies.
