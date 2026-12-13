@@ -3,6 +3,8 @@
 Public plugin catalog and release assets for **JellyGuard**. This repository
 contains release metadata, binaries and versioned source archives.
 
+[Browse the JellyGuard source](https://github.com/irctrakz/jellyguard). The plugin code is licensed under GPL-3.0-only.
+
 ## Installation
 
 Supports Windows x64 and Linux x64/ARM64 with Jellyfin 12.4.0 (plugin ABI 12.4.0.0).
@@ -43,3 +45,5 @@ in JellyGuard when you want to delete that state. A regular uninstall preserves 
 The catalog offers **1.0.0.4** for Linux x64/ARM64 and Windows x64 and retains **1.0.0.3** for Linux rollback.
 
 [Download the 1.0.0.4 source ZIP and build instructions](https://github.com/irctrakz/jellyguard-releases/releases/download/v1.0.0.4/jellyguard-1.0.0.4-source.zip).
+
+[Browse the 1.0.0.4 source and build instructions](https://github.com/irctrakz/jellyguard/blob/v1.0.0.4/SOURCE.md).
