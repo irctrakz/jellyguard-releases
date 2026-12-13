@@ -3,7 +3,7 @@
 Public plugin catalog and release assets for **JellyGuard**. This repository
 contains release metadata, binaries and versioned source archives.
 
-[Browse the JellyGuard source](https://github.com/irctrakz/jellyguard). The plugin code is licensed under GPL-3.0-only.
+[JellyGuard development](https://github.com/irctrakz/jellyguard) is home to the GPL-3.0-only plugin source, [issues](https://github.com/irctrakz/jellyguard/issues), and [pull requests](https://github.com/irctrakz/jellyguard/pulls).
 
 ## Installation
 
